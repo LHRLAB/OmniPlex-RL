@@ -1,0 +1,2 @@
+- name: omniplexrl_agent
+  _target_: train_fold.OmniPlexRLAgentLoop

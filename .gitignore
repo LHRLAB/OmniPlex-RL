@@ -1,0 +1,9 @@
+/dataset/
+/trainer_data/
+/checkpoints/
+/results/
+/outputs/
+/.cache/
+wandb/
+__pycache__/
+*.pyc
