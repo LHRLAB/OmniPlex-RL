@@ -1,6 +1,6 @@
 # OmniPlex-RL
 
-OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning
+Official resources of **"OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning"**. Haoran Luo, Shangyang Wu, Ziyue Zhu, Qika Lin, Jiapu Wang, Siqiang Luo, Luu Anh Tuan. **ICLR 2027** \[[paper](https://arxiv.org/abs/2612.50992)\].
 
 ## Overview
 
@@ -75,11 +75,14 @@ This packs the data, starts the embedding service (port 8010), trains and merges
 If you find this work is helpful for your research, please cite:
 
 ```bibtex
-@article{luo2026omniplexrl,
-  title={OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning},
-  author={Luo, Haoran and Wu, Shangyang and Zhu, Ziyue and Lin, Qika and Wang, Jiapu and Luo, Siqiang and Luu, Anh Tuan},
-  journal={arXiv preprint},
-  year={2026}
+@misc{luo2026omniplexrl,
+      title={OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning}, 
+      author={Haoran Luo and Shangyang Wu and Ziyue Zhu and Qika Lin and Jiapu Wang and Siqiang Luo and Luu Anh Tuan},
+      year={2026},
+      eprint={2612.50992},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.50992}, 
 }
 ```
 
